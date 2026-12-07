@@ -16,8 +16,6 @@ Ding & Zhang, "Causal Tongue-Tie" (EMNLP 2026, [arXiv:2605.25891](https://arxiv.
 2. **Localization** (only if the signal survives stage 1). Attribution patching as a screen, then activation patching by layer and position, on Qwen2.5 0.5B-3B, confirmed at 7B.
 3. **Repair test.** Interventions on the identified components versus matched random controls.
 
-If the text-only baselines account for the probe signal in stage 1, that is the result, and stages 2 and 3 are not run.
-
 ## Methods commitments
 
 - Preregistration before the main experiments.
